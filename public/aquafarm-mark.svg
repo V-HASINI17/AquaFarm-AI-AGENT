@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 96" fill="none">
+  <title>AquaFarm AI fish, shrimp, and flowing water mark</title>
+  <desc>A deep blue fish and warm orange shrimp above flowing aqua and orange waves.</desc>
+  <path d="m23 38-16-13v27l16-12Z" fill="#0E3A63"/>
+  <path d="M19 38c10-15 28-21 46-15 10 3 19 10 27 17-8 7-16 13-27 17-18 6-36 0-46-19Z" fill="#0E3A63"/>
+  <path d="M37 29c9-5 21-5 31-1" stroke="#1B6FB0" stroke-linecap="round" stroke-width="3"/>
+  <path d="M48 40c8-5 15-4 21 1-5 6-12 9-20 8 3-3 3-6-1-9Z" fill="#164F82"/>
+  <circle cx="78" cy="34" r="3.1" fill="#fff"/>
+  <circle cx="78" cy="34" r="1.5" fill="#0A2B4B"/>
+  <path d="M104 39c7-8 17-11 25-7 9 4 9 12 3 19-4 5-11 7-17 4-5-3-3-8 2-9 5-1 7-5 3-8-4-3-10-1-15 5l-7 3 4-7-8-1 10-4Z" fill="#F28C28"/>
+  <path d="M106 36 96 24m9 12-15-5m25 19 2 8m5-7 1 9m5-11 4 8m1-14 7 5" stroke="#D9581D" stroke-linecap="round" stroke-width="1.8"/>
+  <path d="M119 32c5 4 6 10 2 16m8-13c4 4 3 8 0 12" stroke="#D9581D" stroke-linecap="round" stroke-width="1.7"/>
+  <circle cx="105" cy="36" r="2" fill="#14212E"/>
+  <path d="M9 70c20-10 39-10 59-2 23 10 44 10 67-3" stroke="#F28C28" stroke-linecap="round" stroke-width="5"/>
+  <path d="M12 80c18-8 35-8 53-1 22 9 44 9 68-3" stroke="#35AFA1" stroke-linecap="round" stroke-width="3"/>
+</svg>
